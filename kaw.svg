@@ -1,0 +1,11 @@
+<svg class="mark-kaw" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 132" role="img" aria-label="Kaw Bend Brewers">
+<g fill="#164c46" text-anchor="middle">
+<path d="M70 44a30 30 0 0 1 60 0Z" fill="#dc772d"></path>
+<path d="M80 34H120M76 39H124" stroke="#fff2d9" stroke-width="2.5"></path>
+<path d="M25 47Q50 30 79 44T129 45T175 47Q147 43 127 53T75 51T25 47M48 55Q59 49 81 57T126 56Q105 72 78 62T48 55"></path>
+<path d="M39 43Q45 31 52 29V12H58V28Q84 24 100 42Q116 24 142 28V12H148V29Q155 31 161 43H156Q150 32 144 33Q125 28 104 46H96Q80 28 56 33Q48 35 44 43Z"></path>
+<path d="M54 32V43M62 31V41M70 32V42M78 34V46M86 38V48M146 32V43M138 31V41M130 32V44M122 34V47M114 38V49" stroke="#164c46" stroke-width="2.4"></path>
+<text x="100" y="99" font-family="Barlow Condensed,Impact,sans-serif" font-size="46" font-weight="800" textLength="183" lengthAdjust="spacingAndGlyphs">KAW BEND</text>
+<text x="102" y="121" font-family="Inter,sans-serif" font-weight="700" font-size="15" letter-spacing="4">BREWERS</text>
+<path d="M9 115H40M160 115H191" stroke="#164c46" stroke-width="2.5"></path>
+</g></svg>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Masher’s Hub | Take the homebrew club tour</title>
+<meta name="description" content="Join a sample homebrew club, follow a batch of Switchyard Amber and try judging a blind pour. No account needed.">
+<meta name="theme-color" content="#2d1d17">
+<meta property="og:title" content="Masher’s Hub | Your homebrew club, on tap.">
+<meta property="og:description" content="Meet the club, score a blind pour and cast a People’s Choice vote in this interactive preview.">
+<meta property="og:image" content="https://yourgeekguy.github.io/mashers-hub-tour/share.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Masher’s Hub — Your homebrew club, on tap."><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="stein.svg"><link rel="preload" as="font" type="font/ttf" href="display.ttf" crossorigin>
+<link rel="stylesheet" href="tour.css"><script defer src="tour.js"></script>
+</head>
+<body id="top">
+<svg width="0" height="0" class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<path id="arr" d="M3 12H21M14 5L21 12L14 19"></path>
+<path id="down" d="M12 3V21M5 14L12 21L19 14"></path>
+<path id="tick" d="M3 12L9 18L21 5"></path>
+<path id="chat" d="M20 5H4Q2 5 2 7V16Q2 18 4 18H7V22L13 18H20Q22 18 22 16V7Q22 5 20 5ZM7 10H17M7 14H13"></path>
+<path id="members" d="M3 21V19Q3 14 9 14T15 19V21M9 3a4 4 0 1 0 .01 0M16 4Q22 7 16 11M18 15Q22 16 22 21"></path>
+<path id="cal" d="M3 6Q3 4 5 4H19Q21 4 21 6V19Q21 21 19 21H5Q3 21 3 19ZM3 9H21M8 2V6M16 2V6M8 15L11 18L16 12"></path>
+<path id="dues" d="M3 6Q3 4 5 4H19Q21 4 21 6V18Q21 20 19 20H5Q3 20 3 18ZM3 10H21M7 15H10"></path>
+<path id="home" d="M2 11L12 2L22 11M5 10V21H19V10M10 21V14H14V21"></path>
+<path id="star" d="M12 1L15 8L23 9L17 15L19 23L12 19L5 23L7 15L1 9L9 8Z"></path>
+</defs></svg><a class="skip" href="#main">Skip to tour</a>
+<header class="wrap"><a href="#top"><img src="logo.webp" alt="Masher’s Hub" width="210"></a>
+<nav aria-label="Tour"><a href="#club">Club life</a><a href="#batch">Recipe book</a><a href="#flow">Judging</a><a href="#crowd">Voting</a></nav>
+<button class="share" id="share">Share tour <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V2M7 7l5-5 5 5M6 10H3v11h18V10h-3"/></svg></button></header>
+<main id="main">
+<section class="wrap hero">
+<div><h1>Your homebrew<br>club, <span>on tap.<svg viewBox="0 0 317 29" aria-hidden="true"><path d="M5 21Q120 -4 311 10Q156 6 64 25Q178 14 264 21"/></svg></span></h1>
+<p>Find a club, swap recipes and see what the judges thought of your latest batch. Take a spin through Masher’s Hub with the Riverbend Brewers.</p>
+<div class="actions"><a class="primary" href="#club">Explore the club</a><a href="#flow">Try blind judging</a></div>
+</div>
+<div class="dash" aria-label="Sample club dashboard">
+<div class="dashhead"><span><svg class="ico"><use href="#home"/></svg> My clubs</span><b>Riverbend Brewers</b><a href="#club" data-go="profile" aria-label="Open sample profile" class="avatar">JD</a></div>
+<div class="banner"><div><small>Saturday, May 15 · 2 PM</small><h3>Spring bottle swap</h3><p>Bring two bottles and a tasting glass.</p><button class="mini" data-act="rsvp">RSVP to event</button></div><img src="stein.svg" alt=""></div>
+<div class="inbox"><b>Club activity</b>
+<a href="#club" data-go="chat"><svg class="ico"><use href="#chat"/></svg><span><strong>Anyone splitting a sack of Munich?</strong><small>Maya Chen · Club discussion</small></span></a>
+<a href="#batch"><svg class="ico"><use href="#star"/></svg><span><strong>Switchyard Amber took gold</strong><small>Copper Kettle Classic · Results</small></span></a></div>
+</div>
+</section>
+<div class="cream">
+<section class="wrap two" id="club">
+<div><h2>Meet your club.</h2>
+<p>Start with the people who brew near you. Try joining a club, finding a brew day or checking in on the latest grain buy.</p>
+<div id="club-options" aria-label="Choose a club tool" role="group" class="options"></div></div>
+<div class="panel" id="club-screen"></div>
+</section></div>
+<section id="batch" class="wrap two reverse">
+<div><h2>From recipe to <em>trophy case.</em></h2><p>One brewer’s amber ale became a club favorite. Follow batch 17 from the grain bill to the judges’ table and see which details stay private.</p>
+<div id="batch-options" class="switch" role="group" aria-label="Follow this batch"></div></div>
+<div class="panel recipe" id="batch-screen"></div>
+</section>
+<div class="cream">
+<section id="flow" class="wrap two"><div><h2>Judge a blind pour.</h2>
+<p>At Table 2, all you know is the style and the code on the glass. Score K-17, then switch seats to see how the brewer gets your notes.</p>
+<div id="flow-options" class="switch" role="group" aria-label="Tasting role"></div>
+<p class="fine">Practice scorecard with a simplified rubric. Anything you enter stays in this tab.</p></div>
+<div class="panel" id="flow-screen"></div></section></div>
+<section id="crowd" class="wrap two"><div><h2>Give the crowd <em>a vote.</em></h2><p>Festival guests scan a code at the tap. They can rate a pour or spend their tokens on a favorite. Try both ballots here.</p>
+<div class="switch" id="crowd-options" role="group" aria-label="Sample festival ballot"></div></div>
+<div class="panel" id="crowd-screen"></div></section>
+</main>
+<footer class="wrap"><a href="#top"><img src="logo.webp" width="170" alt="Masher’s Hub"></a><p>Interactive preview with recreated screens and fictional data.<br>No real memberships, payments, messages or votes.</p><a href="#top">Back to top</a></footer>
+<div id="note" role="status"></div>
+<dialog><h3>Share the tour</h3><label>Public link<input readonly id="url"></label><button class="mini" id="close">Done</button></dialog>
+</body></html>

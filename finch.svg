@@ -1,0 +1,11 @@
+<svg class="mark-finch" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 224 142" role="img" aria-label="Copper Finch Brewers">
+<g fill="#7e301f">
+<path d="M106 18C127 5 139 12 144 23L158 31L142 32C141 50 128 61 109 60L72 75L85 56L60 51Q91 47 106 18Z"></path>
+<path d="M124 30Q104 23 76 13L95 41Q109 53 124 30Z" fill="#bc572e" stroke="#fff2d9" stroke-width="3"></path>
+<path d="M81 25L107 37M119 60L116 67H122M107 59L104 67H110" stroke="#7e301f" fill="none" stroke-width="3"></path>
+<circle cx="133" cy="23" r="2.5" fill="#fff2d9"></circle>
+<path d="M51 35L39 27L48 40L37 44L53 44L56 57L58 42L71 37L58 36L56 24ZM172 11L168 26L158 30L168 33L172 47L175 33L186 30L175 26Z" fill="#c46931"></path>
+<g text-anchor="middle"><text x="111" y="102" font-family="Georgia,serif" font-weight="bold" font-style="italic" font-size="35" letter-spacing="-1.7" textLength="218" lengthAdjust="spacingAndGlyphs">Copper Finch</text>
+<text x="113" y="126" font-family="Georgia,serif" font-weight="bold" font-size="16" letter-spacing="4">BREWERS</text></g>
+<path d="M15 120H48M176 120H209" stroke="#7e301f" stroke-width="2"></path>
+</g></svg>
